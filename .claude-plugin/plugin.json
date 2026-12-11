@@ -1,0 +1,8 @@
+{
+  "name": "yt-beceri",
+  "version": "1.0.0",
+  "description": "YouTube kanalı yürütmek için 12 Türkçe Claude becerisi: senaryo, kanca, başlık + küçük resim, kurgu notları, izleyici tutma, Shorts, SEO, bölümler, yorumlar, planlama, viral araştırma ve kanal denetimi. Kayıt, API anahtarı ya da hesap bağlantısı gerektirmez; hiçbir şeyi yayınlamaz.",
+  "author": { "name": "yt-beceri katkıcıları" },
+  "license": "MIT",
+  "keywords": ["youtube", "icerik-uretici", "turkce", "senaryo", "seo", "shorts"]
+}
