@@ -1,0 +1,12 @@
+{
+  "name": "yt-beceri-pazari",
+  "description": "Türkçe YouTube içerik üretici becerileri",
+  "owner": { "name": "yt-beceri katkıcıları" },
+  "plugins": [
+    {
+      "name": "yt-beceri",
+      "source": "./",
+      "description": "YouTube kanalı yürütmek için 12 Türkçe beceri ve yerel Python araçları. Hiçbir şeyi yayınlamaz."
+    }
+  ]
+}
